@@ -15,9 +15,15 @@ Once compiled, use the following command line:
 This is an example simulation. Various parameters can be edited to change what is being simulated.
 
 -'swarmbehav' is the behaviour of the swarm - can be AGGREGATION, DISPERSION, FLOCKING, HOMING.
+
 -'errorbehav' is the faulty robot behaviour - can be RNDWK, CIRCL, STRLN, STOP. Being random movement, move in a circle, move in a straight line, and stop moving respectively.
+
 -'misbehavestep' is the time step at which the faulty robot will start performing its faulty behaviour
+
 -'count' is the number of robots in the swarm
+
 -'featuredepth' is the number of values a feature in the feature vector can be
+
 -The value after '-s' (100 in the example above) is the random seed used to initialise the simulation
+
 -The value after '-n' (15000 in the example above) is the number of time steps to run the simulation for
